@@ -8,8 +8,8 @@ Zapisovateľ: Mikuláš Zelenák
 
 # Conclusion
 * Roles:
-* * Management of work: Mikuláš Zelenák
-* * Management of comunication: Ivana Zeleňáková
-* * Implementation: Ján Radovan Zubo
-* * Documentation: Mariia Lementa
+** Management of work: Mikuláš Zelenák
+** Management of comunication: Ivana Zeleňáková
+** Implementation: Ján Radovan Zubo
+** Documentation: Mariia Lementa
 * Weekly meetings will take place every Thursdays at 15:00
