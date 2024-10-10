@@ -1,5 +1,7 @@
 Date: 09.26. 2024
+
 Present: Mikuláš Zelenak, Ivana Zeleňáková, Ján Radovan Zubo, Mariia Lementa
+
 Zapisovateľ: Mikuláš Zelenák
 
 # Agenda
