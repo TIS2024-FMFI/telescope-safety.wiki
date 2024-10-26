@@ -11,4 +11,4 @@ Zapisovateľ: Ivana Zeleňáková 🐹
 
 # Conclusion
 * 🦝 - Opraviť KP
-* 🦊 🐹 🐤 🦝 - Stiahnuť postrebné softvéry 
+* 🦊 🐹 🐤 🦝 - Stiahnuť potrebné softvéry 
