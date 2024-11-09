@@ -7,7 +7,7 @@ Zapisovateľ: Ján Radovan Zubo 🐤
 # Agenda
 * konzultácie k UML diagramom do návrhu
 * rozdelenie práce na diagramoch
-  * UML component diagram - Zelenák 🦊, Zubo 🐤
+  * UML deployment diagram - Zelenák 🦊, Zubo 🐤
 
 * stretnutie o týždeň
 * konzultácie ohľadom používateľského rozhrania a jeho návrhu
