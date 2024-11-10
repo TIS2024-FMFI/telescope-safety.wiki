@@ -10,6 +10,7 @@ Zapisovateľ: Ján Radovan Zubo 🐤
   * UML deployment diagram - Zelenák 🦊, Zubo 🐤
 
 * stretnutie o týždeň
+  * Zrušené pre midterm z iného predmetu
 * konzultácie ohľadom používateľského rozhrania a jeho návrhu
   * Mariia Lementa 🦝 spraví návrh používateľského rozhrania
 * konzultácie ohľadom pojmou spojených s inerciálnou jednotkou - elevácia, azimut; ich vyhodnocovanie
