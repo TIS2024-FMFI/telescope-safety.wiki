@@ -1,7 +1,7 @@
 Dátum: 21.11.2024
 
 Prítomnosť: Mikuláš Zelenák 🦊, Mariia Lementa 🦝, Ján Radovan Zubo 🐤, Ivana Zeleňáková 🐹
-Zapisovateľ: Ján Radovan Zubo 🐤
+<br>Zapisovateľ: Ján Radovan Zubo 🐤
 
 # Agenda
 * dokončenie návrhu
