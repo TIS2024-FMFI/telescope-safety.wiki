@@ -15,6 +15,7 @@ prekonzultovať:
 # Conclusion
 
 Používateľské rozhranie
+
 2 stránky:
 
 1. Hlavná stránka
@@ -31,6 +32,7 @@ Používateľské rozhranie
 * shut down button
 
 Plán implementácie- podrobnejšie v #10
+
 Ján Radovan Zubo 🐤
 * program na získavanie údajov z inerciálnej jednotky (modul s inerciálnou jednotkou)
 * program na rádiové zasielanie údajov (modul s inerciálnou jednotkou)
