@@ -31,20 +31,25 @@ Používateľské rozhranie
 * stiahnutie udalostí
 * shut down button
 
-Plán implementácie- podrobnejšie v #10
+Plán implementácie
 
+Modul s inerciálnou jednotkou
+* program v jazyku C vytvorený vo vývojovom prostredí Arduino IDE na Teensy doske pre získanie údajov z inerciálnej jednotky 10 DOF IMU Sensor,ICM20948 vo forme Eulerových uhlov, výpočet kvaterniónov
+* program na Teensy doske pre vysielač Arduino Lora v jazyku C vytvorený vo vývojovom prostredí Arduino IDE na rádiové zasielanie údajov získaných vo vyššie opísanom programe
 Ján Radovan Zubo 🐤
-* program na získavanie údajov z inerciálnej jednotky (modul s inerciálnou jednotkou)
-* program na rádiové zasielanie údajov (modul s inerciálnou jednotkou)
-* program na vyhodnotenie nebezpečenstva (riadiaca jednotka)
 
+Riadiaca jednotka
+* program v jazyku C vytvorený vo vývojom prostredí virtual studio code pre spracovanie údajov prijatých u prijímača arduino lora
+* program v jazyku C na vyhodnotenie nebezpečenstva podľa získaných a konfiguračných údajov, spúšťanie alarmu, vypnutie systému
+Ján Radovan Zubo 🐤
+
+* program v jazyku C pre spúšťanie webového servera
+* program v jazyku C pre Ethernet komunikáciu
 Mikuláš Zelenák 🦊
-* program na Ethernet komunikáciu
-* program na spúšťanie webového servera
 
+* program pre logovanie dát, posielanie na webový server
+* program na vypísanie dát na displej
+Ivana Zeleňaková 🐹
+
+* program v html, css a javascript jazyku pre stránky používateľského rozhrania(konfiguračná stránka, informačná stránka)
 Mariia Lementa 🦝
-* naprogramovať stránky používateľského rozhrania
-
-Ivana Zeleňáková 🐹
-* program na logavanie dát a odosielanie na web server 
-* program na vypisovanie údajov na displej
