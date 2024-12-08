@@ -36,7 +36,7 @@ Plán implementácie- podrobnejšie v #10
 Ján Radovan Zubo 🐤
 * program na získavanie údajov z inerciálnej jednotky (modul s inerciálnou jednotkou)
 * program na rádiové zasielanie údajov (modul s inerciálnou jednotkou)
-* program na vyhodnotenie nebezpečenstva (modul s inerciálnou jednotkou)
+* program na vyhodnotenie nebezpečenstva (riadiaca jednotka)
 
 Mikuláš Zelenák 🦊
 * program na Ethernet komunikáciu
