@@ -45,8 +45,10 @@ Ján Radovan Zubo 🐤
 
 ***
 
-* program v jazyku C pre spúšťanie webového servera
-* program v jazyku C pre Ethernet komunikáciu
+* program v jazyku C pre príjem HTTP requestov a distribúciu statických súborov
+* program v jazyku C pre príjem HTTP POST requestov na konfiguráciu systému
+* program v jazyku C pre príjem HTTP POST requestov na zipovanie a stiahnutie logovych dat
+* program v jazyku C pre upgrade HTTP na WebSocket a naslednu distribuciu aktuálnych dát z inerciálnej jednotky
 Mikuláš Zelenák 🦊
 
 ***
