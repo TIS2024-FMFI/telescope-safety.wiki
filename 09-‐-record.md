@@ -43,16 +43,19 @@ Riadiaca jednotka
 * program v jazyku C na vyhodnotenie nebezpečenstva podľa získaných a konfiguračných údajov, spúšťanie alarmu, vypnutie systému
 Ján Radovan Zubo 🐤
 
+***
 
 * program v jazyku C pre spúšťanie webového servera
 * program v jazyku C pre Ethernet komunikáciu
 Mikuláš Zelenák 🦊
 
+***
 
 * program pre logovanie dát, posielanie na webový server
 * program na vypísanie dát na displej
 Ivana Zeleňaková 🐹
 
+***
 
 * program v html, css a javascript jazyku pre stránky používateľského rozhrania(konfiguračná stránka, informačná stránka)
 Mariia Lementa 🦝
