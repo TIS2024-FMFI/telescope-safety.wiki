@@ -19,6 +19,9 @@ Zapisovateľ: Mikuláš Zelenák 🦊
 
 # Rozdelenie práce
 Mikuláš Zelenák 🦊 - spravit popis riadiacej jednotky v navrhu, popisanie formatu suborov, zmena uvodneho textu v navrhu (Cast tykajuca sa serverov)
+
 Mariia Lementa 🦝 - [doplnit diagramy do navrhu](https://stackoverflow.com/questions/14494747/how-to-add-images-to-readme-md-on-github), navrh funkcii pre JS
+
 Ján Radovan Zubo 🐤 - spravit popis inercialnej jednotky v navrhu, zmena uvodneho textu v navrhu, doplnit plan implementacie do navrhu
+
 Ivana Zeleňáková 🐹 - Doplnit ucel navrhu, zhodnotit navrh funkcii, doplnit navrh pouzivatelskeho rozhrania do navrhu, doplnit do uzivatelskeho rozhrania (hlavna stranka) button na znovu spustenie motorov na ovladanie polohy dalekohladu. Doplnit do navrhu upozornenia na stav riadiacej jednotky a inercialnej jednotky.
